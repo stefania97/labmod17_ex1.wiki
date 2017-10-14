@@ -22,9 +22,8 @@ con dimensioni casuali e lo dispongo parallelamente alle immagini di riferimento
 * nel pannello modify a destra -> edit Poly -> edge 
 * Aggiungo 4 "swift loop" dal pannello in alto nei punti in cui la boccetta si allarga/restringe
 * con il comando scala seleziono i loop e faccio assumere la forma rotondeggiante (guardando principalmente la viewport frontale e laterale)
-![4](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4.%20aggiungo%20un%20loop.png)
-![4.1](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4.1%20aggiungo%20i%20loop.png)
-![4.2](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4.2%20do%20la%20forma%20rotondeggiante.png)
+![4](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4%20aggiungo%20i%20loop.png)
+![4.1](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4.1%20do%20la%20forma%20rotondeggiante.png)
 
 ## 5.  Creo il collo della boccetta
 * clicco su polygon nel pannello edit poly a destra e seleziono il primo poligono nella parte superiore 
