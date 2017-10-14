@@ -37,7 +37,6 @@ con dimensioni casuali e lo dispongo parallelamente alle immagini di riferimento
 ## 6. Applico il turbosmooth 
 * vedendo la forma finale aggiungo qualche altro loop e li scalo per definire meglio la sagoma
 ![6](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/6.%20applico%20il%20turbosmooth.png)
-![6.1](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/6.1%20aggiungo%20qualche%20altro%20loop.png)
 
 ## 7. Modifico il tappo
 * clicco con il tasto destro sul box del tappo -> convert to -> editable poly
