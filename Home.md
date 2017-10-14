@@ -1,27 +1,27 @@
 # Modellazione di una boccetta di profumo
 
 ## 1. Creo i 3 piani ortogonali con le immagini di riferimento
--applico loro la texture con il metodo insegnatoci in aula (https://www.youtube.com/watch?v=-fNFHjatWds) 
+* applico loro la texture con il metodo insegnatoci in aula (https://www.youtube.com/watch?v=-fNFHjatWds) 
 ![1](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1.%20immagini%20riferimento.png)
 
 ## 2. Creo un "box" 
 con dimensioni casuali e lo dispongo parallelamente alle immagini di riferimento
--lo rendo trasparente cliccandoci sopra con il tasto destro -> object properties -> flaggo la casella see through 
--infine modifico le dimensioni del box, adattandole alle misure reali delle foto
--premo f4 per la visualizzazione "edged faces"
+* lo rendo trasparente cliccandoci sopra con il tasto destro -> object properties -> flaggo la casella see through 
+* infine modifico le dimensioni del box, adattandole alle misure reali delle foto
+* premo f4 per la visualizzazione "edged faces"
 ![2](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2.%20box%20trasparente%20allineato%20con%20le%20immagini.png)
 
 ## 3.  Creo gli altri elementi che completano la geometria dell'oggetto
--creo un cilindro pe il collo della bottiglia e un box per il tappo 
--adatto le loro dimensioni a quelle delle foto 
--rendo anche questi trasparenti 
+* creo un cilindro pe il collo della bottiglia e un box per il tappo 
+* adatto le loro dimensioni a quelle delle foto 
+* rendo anche questi trasparenti 
 ![3](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3.%20elementi%20per%20il%20tappo.png)
 
 ## 4.  Inizio la modellazione del box principale
--tasto destro -> convert to -> editable Poly
--nel pannello modify a destra -> edit Poly -> edge 
--Aggiungo 4 "swift loop" dal pannello in alto nei punti in cui la boccetta si allarga/restringe
--con il comando scala seleziono i loop e faccio assumere la forma rotondeggiante (guardando principalmente la viewport frontale e laterale)
+* tasto destro -> convert to -> editable Poly
+* nel pannello modify a destra -> edit Poly -> edge 
+* Aggiungo 4 "swift loop" dal pannello in alto nei punti in cui la boccetta si allarga/restringe
+* con il comando scala seleziono i loop e faccio assumere la forma rotondeggiante (guardando principalmente la viewport frontale e laterale)
 ![4](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4.%20aggiungo%20un%20loop.png)
 ![4.1](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4.1%20aggiungo%20i%20loop.png)
 ![4.2](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4.2%20do%20la%20forma%20rotondeggiante.png)
