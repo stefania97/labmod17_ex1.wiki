@@ -48,14 +48,17 @@ con dimensioni casuali e lo dispongo parallelamente alle immagini di riferimento
 * clicco sul box principale della boccetta e tolgo (momentaneamente) il turbosmooth
 * cliccosu polygon nel pannello edit poly a destra e seleziono l'ultimo poligono nella parte inferiore
 * con l'operazione "scala" ramifico la base 
+![8](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/8.%20seleziono%20il%20poligono%20inferiore.png)
+
 * la base del profumo presenta un incavo di pochi millimetri che realizzo con l'operazione "extrude" verso l'interno e poi con "scala" lo ramifico verso l'alto
 * aggiungo un loop all'esterno della base in corrispondenza dell'incavo in modo da creare lo spessore
+![8.1](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/8.1%20creo%20incavo%20e%20aggiungo%20loop.png)
+
 * riattivo il turbosmooth e tra le opzioni inserisco iterations: 2 in modo da aumentare l'effetto smusso
+![8.2](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/8.2%20attivo%20turbosmooth.png)
+
 * tolgo il turbosmooth e aggiungo altri due loop, uno sopra e uno sotto il precedente, poco prima della fine della sagoma. Quest'ultimo lo scalo, allargandolo verso l'esterno. 
 * riattivo il turbosmooth
-![8](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/8.%20seleziono%20il%20poligono%20inferiore.png)
-![8.1](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/8.1%20creo%20incavo%20e%20aggiungo%20loop.png)
-![8.2](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/8.2%20attivo%20turbosmooth.png)
 ![8.3](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/8.3%20aggiungo%20altri%20due%20loop.png)
 ![8.4](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/8.4%20riattivo%20turbosmooth.png)
 
