@@ -27,8 +27,8 @@ con dimensioni casuali e lo dispongo parallelamente alle immagini di riferimento
 
 ## 5.  Creo il collo della boccetta
 * clicco su polygon nel pannello edit poly a destra e seleziono il primo poligono nella parte superiore 
-* applico il comando bevel (estrude e ramifica) fino a raggiungere il cilindro del tappo, poi scalo gli "edge" che si sono creati cliccando su edit poly-> edge (guardando principalmente la viewport frontale e laterale)
-* rimanendo in edit poly -> edge, aggiungo due loop dove la boccetta si restringe e li scalo
+* applico il comando bevel che insieme estrude e ramifica, fino a raggiungere il cilindro del tappo
+* rimanendo in edit poly -> edge, aggiungo due loop dove la boccetta si restringe ulteriormente e li scalo
 ![5](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/5%20seleziono%20il%20poligono%20superiore.png)
 ![5.1](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/5.1%20bevel%20fino%20a%20raggiungere%20il%20cilindro.png)
 ![5.2](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/5.2%20aggiungo%20due%20loop%20dove%20si%20restringe.png)
