@@ -91,3 +91,4 @@ con dimensioni casuali e lo dispongo parallelamente alle immagini di riferimento
 
 ## 11. Creo il liquido all'interno
 seguendo questo tutorial, passo dopo passo https://www.youtube.com/watch?v=P1lKAnFTYcc
+![11](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/9.9%20liquido.png)
