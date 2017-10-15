@@ -62,4 +62,15 @@ con dimensioni casuali e lo dispongo parallelamente alle immagini di riferimento
 ![8.3](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/8.3%20aggiungo%20altri%20due%20loop.png)
 ![8.4](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/8.4%20riattivo%20turbosmooth.png)
 
-## 9. work in progress...
+## 9. Creo giunti di fabbrica laterali
+* disattivo il turbosmooth e clicco su un nuovo edit poly nel pannello a destra -> edge
+* creo due loop che corrono lungo il profilo
+![9](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/9.%20aggiungo%20loop%20giunti%20laterali.png)
+
+* clicco su edit poly -> polygon e seleziono dalla vista laterale, tenendo premuto crtl, i poligoni che andrò poi ad estrudere di o,5. Lascio invariati gli ultimi due poligoni in prossimità della base
+![9.1](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/9.1%20seleziono%20i%20poligoni.png)
+![9.2](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/9.2%20estrudo%20i%20poligoni.png)
+* ripeto l'operazione con l'altro lato e attivo il turbosmooth
+![9.3](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/9.3%20attivo%20turbosmooth.png)
+
+## 10. work in progress..
