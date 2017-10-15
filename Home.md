@@ -73,4 +73,18 @@ con dimensioni casuali e lo dispongo parallelamente alle immagini di riferimento
 * ripeto l'operazione con l'altro lato e attivo il turbosmooth
 ![9.3](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/9.3%20attivo%20turbosmooth.png)
 
-## 10. work in progress..
+## 10. Creo le sporgenze sulle due facce
+* clicco su edit poly -> polygon e seleziono dalla vista frontale, tenendo premuto crtl, i poligoni centrali
+* con il comando "bevel" creo un restringimento della faccia 
+* con il comando "estrudi" creo il rientro di 2.0
+![10](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/9.4%20faccia%20anteriore.png)
+
+* aggiungo un loop esterno al cerchio appena creato 
+![10.1](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/9.5%20aggiungo%20due%20loop.png)
+
+* clicco su edit poly -> vertex aggiungo e muovo i vertici in modo da formare un cerchio
+![10.2](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/9.6%20do%20la%20forma%20di%20un%20cerchio.png)
+* seleziono i poligoni che si sono creati tra i due loop e li estrudo verso l'esterno, poi attivo il turbosmooth
+* ripeto le operazioni nell'altra faccia 
+![10.3](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/9.7%20seleziono%20i%20poligoni%20in%20mezzo.png)
+![10.4](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/9.8%20turbosmooth.png)
