@@ -67,7 +67,7 @@ con dimensioni casuali e lo dispongo parallelamente alle immagini di riferimento
 * creo due loop che corrono lungo il profilo
 ![9](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/9.%20aggiungo%20loop%20giunti%20laterali.png)
 
-* clicco su edit poly -> polygon e seleziono dalla vista laterale, tenendo premuto crtl, i poligoni che andrò poi ad estrudere di o,5. Lascio invariati gli ultimi due poligoni in prossimità della base
+* clicco su edit poly -> polygon e seleziono dalla vista laterale, tenendo premuto crtl, i poligoni che andrò poi ad estrudere di 0,5. Lascio invariati gli ultimi due poligoni in prossimità della base
 ![9.1](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/9.1%20seleziono%20i%20poligoni.png)
 ![9.2](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/9.2%20estrudo%20i%20poligoni.png)
 * ripeto l'operazione con l'altro lato e attivo il turbosmooth
