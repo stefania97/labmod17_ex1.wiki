@@ -88,3 +88,6 @@ con dimensioni casuali e lo dispongo parallelamente alle immagini di riferimento
 * ripeto le operazioni nell'altra faccia 
 ![10.3](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/9.7%20seleziono%20i%20poligoni%20in%20mezzo.png)
 ![10.4](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/9.8%20turbosmooth.png)
+
+## 11. Creo il liquido all'interno
+seguendo questo tutorial, passo dopo passo https://www.youtube.com/watch?v=P1lKAnFTYcc
