@@ -1,94 +1,62 @@
-# Modellazione di una boccetta di profumo
+## Modellazione del corpo principale
+* creo un "box" con dimensioni 10x10x3
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_creo%20box.png)
+* lo rendo una "editable poly" (tasto destro -> convert to -> editable poly)
+* clicco su polygon e seleziono le due facce grandi del box
+* cerco il comando inset (sotto edit polygon, nel pannello a destra) e ne applico prima uno da da 1.6 e poi uno da 0.36 
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_inset%20numero%201.png)
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_inset%20numero%202.png)
+* solo su una delle due facce (che sarà il retro della boccetta) applico altri due inset, uno da 1,0 e l'altro da 0.36
+* selezionando "edge" dal pannello a destra, clicco su Swift loop in alto e aggiungo 4 loop in prossimità degli inset appena creati
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_aggiungo%204%20loop.png)
+* tornando su polygon nel pannello di destra, seleziono adesso le quattro facce piccole del box
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_seleziono%20le%204%20facce%20piccole.png)
+* creo un inset da 1.25 e poi applico un'estruzione (by local normals) di 0.2
+* torno su edge (pannelo di destra) e seleziono tutti gli edge verticali (IMPORTANTE: selezionare gli edge di entrambe le facce, ci si può aiutare con la visione "wireframe") e clicco prima su Ring e poi su connect (pannello a destra)
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_seleziono%20gli%20edge%20orizzontali.png)
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_connect%20verticale.png)
+* ripeto il procedimento con gli edge orizzontali
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_connect%20orizzontale.png)
+* seleziono contemporaneamente (tenendo premuto ctrl) i vertici (da entrambe le facce) delle diagonali e li scalo fino ad ottenere un ottagono
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_seleziono%20i%20vertici.png)
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_scalo%20i%20vertici.png)
+* attivo il turbosmooth e imposto "iterations" a 3
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_attivo%20turbo.png)
 
-## 1. Creo i 3 piani ortogonali con le immagini di riferimento
-* applico loro la texture con il metodo insegnatoci in aula (https://www.youtube.com/watch?v=-fNFHjatWds) 
-![1](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1.%20immagini%20riferimento.png)
 
-## 2. Creo un "box" 
-con dimensioni casuali e lo dispongo parallelamente alle immagini di riferimento
-* lo rendo trasparente cliccandoci sopra con il tasto destro -> object properties -> flaggo la casella see through 
-* infine modifico le dimensioni del box, adattandole alle misure reali delle foto
-* premo f4 per la visualizzazione "edged faces"
-![2](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2.%20box%20trasparente%20allineato%20con%20le%20immagini.png)
+## Modellazione della base
+* applico il modificatore "slice" alla base del corpo principale (lo si trova nel menù a tendina dei modificatori sulla destra)
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2_slice.png)
+* creo una nuova edit poly, clicco su border e seleziono il bordo vuoto appena tagliato
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2_border.png)
+* aggiungo un "cap", ovvero una copertura piatta (il comando lo si trova nel pannello di destra sotto "edi borders")
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2_cap.png)
+* clicco su polygon e poi su "cut" (nel pannello di destra sotto "edit geometry") creando due tagli per escludere la parte che non serve per la base
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2_cut.png)
+* seleziono solo la polygon centrale e applico un inset da 0.45 e poi estrudo di 0.34
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2_inset%20e%20extrude.png)
 
-## 3.  Creo gli altri elementi che completano la geometria dell'oggetto
-* creo un cilindro pe il collo della bottiglia e un box per il tappo 
-* adatto le loro dimensioni a quelle delle foto 
-* rendo anche questi trasparenti 
-![3](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3.%20elementi%20per%20il%20tappo.png)
 
-## 4.  Inizio la modellazione del box principale
-* tasto destro -> convert to -> editable Poly
-* nel pannello modify a destra -> edit Poly -> edge 
-* Aggiungo 4 "swift loop" dal pannello in alto nei punti in cui la boccetta si allarga/restringe
-* con il comando scala seleziono i loop e faccio assumere la forma rotondeggiante (guardando principalmente la viewport frontale e laterale)
-![4](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4%20aggiungo%20i%20loop.png)
-![4.1](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4.1%20do%20la%20forma%20rotondeggiante.png)
+## Modellazione del collo della boccetta
+* creo una nuove edit poly, clicco su edge, seleziono gli edge in corrispondenza del collo della boccetta e cancello (canc da tastiera)
+* clicco su border e tenendo premuto shift + muovi verso l'alto creo il collo della boccetta
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3_seleziono%20gli%20edge.png)
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3_cancello.png)
+* clicco su vertex e seleziono i vertici in prossimità del collo e li scalo in modo da diminuire il loro spessore man mano che ci si avvicina al collo
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3_seleziono%20vertici%20prossimi%20al%20collo.png)
+* seleziono i vertici in cima al collo e li scalo completamente secondo l'asse y, in modo da renderli piatti. Poi li scalo in modo da fargli assumere la giusta conformazione
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3_appiattisco%20i%20vertici%20in%20cima.png)
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3_scalo%20i%20vertici%20in%20cima.png)
+* applico il turbosmooth con iterations:2
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3_turbosmooth.png)
 
-## 5.  Creo il collo della boccetta
-* clicco su polygon nel pannello edit poly a destra e seleziono il primo poligono nella parte superiore 
-* applico il comando bevel che insieme estrude e ramifica, fino a raggiungere il cilindro del tappo
-* rimanendo in edit poly -> edge, aggiungo due loop dove la boccetta si restringe ulteriormente e li scalo
-![5](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/5%20seleziono%20il%20poligono%20superiore.png)
-![5.1](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/5.1%20bevel%20fino%20a%20raggiungere%20il%20cilindro.png)
-![5.2](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/5.2%20aggiungo%20due%20loop%20dove%20si%20restringe.png)
-![5.3](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/5.3%20scalo%20i%20due%20loop.png)
 
-## 6. Applico il turbosmooth 
-* vedendo la forma finale aggiungo qualche altro loop e li scalo per definire meglio la sagoma
-![6](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/6.%20applico%20il%20turbosmooth.png)
+## Modellazione del tappo
+* creo il profilo del tappo usando i punti minimi necessari (strumento linea nel pannello a destra) per una forma ancora approssimativa
+* seleziono i vertici che voglio modellare-> tasto destro -> Bezier corner -> strumento muovi e faccio assumere loro la forma più corretta (https://www.youtube.com/watch?v=Qjnz8JEfOlU)
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4_linea%20e%20tappo.png)
+* quando sono soddisfatta della sagoma esco da vertex e clicco su line, poi applicho il modificatore "lathe" che fa ruotare la linea di 360° e aumento i segmenti in modo da rendere il tappo più curvo
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4_tappo%20finito.png)
+* unisco il tappo alla boccetta e clicco su "attach" per renderlo un unico oggetto
 
-## 7. Modifico il tappo
-* clicco con il tasto destro sul box del tappo -> convert to -> editable poly
-* nel pannello modify a destra -> edit Poly -> edge 
-* aggiungo 10 swift loop e li scalo sia nella viewport frontale che laterale, poi applico il turbosmooth
-![7](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/7.%20aggiungo%20loop%20del%20tappo%20e%20turbosmooth.png)
-
-## 8. Modifico la base
-* clicco sul box principale della boccetta e tolgo (momentaneamente) il turbosmooth
-* cliccosu polygon nel pannello edit poly a destra e seleziono l'ultimo poligono nella parte inferiore
-* con l'operazione "scala" ramifico la base 
-![8](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/8.%20seleziono%20il%20poligono%20inferiore.png)
-
-* la base del profumo presenta un incavo di pochi millimetri che realizzo con l'operazione "extrude" verso l'interno e poi con "scala" lo ramifico verso l'alto
-* aggiungo un loop all'esterno della base in corrispondenza dell'incavo in modo da creare lo spessore
-![8.1](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/8.1%20creo%20incavo%20e%20aggiungo%20loop.png)
-
-* riattivo il turbosmooth e tra le opzioni inserisco iterations: 2 in modo da aumentare l'effetto smusso
-![8.2](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/8.2%20attivo%20turbosmooth.png)
-
-* tolgo il turbosmooth e aggiungo altri due loop, uno sopra e uno sotto il precedente, poco prima della fine della sagoma. Quest'ultimo lo scalo, allargandolo verso l'esterno. 
-* riattivo il turbosmooth
-![8.3](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/8.3%20aggiungo%20altri%20due%20loop.png)
-![8.4](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/8.4%20riattivo%20turbosmooth.png)
-
-## 9. Creo giunti di fabbrica laterali
-* disattivo il turbosmooth e clicco su un nuovo edit poly nel pannello a destra -> edge
-* creo due loop che corrono lungo il profilo
-![9](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/9.%20aggiungo%20loop%20giunti%20laterali.png)
-
-* clicco su edit poly -> polygon e seleziono dalla vista laterale, tenendo premuto crtl, i poligoni che andrò poi ad estrudere di 0,5. Lascio invariati gli ultimi due poligoni in prossimità della base
-![9.1](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/9.1%20seleziono%20i%20poligoni.png)
-![9.2](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/9.2%20estrudo%20i%20poligoni.png)
-* ripeto l'operazione con l'altro lato e attivo il turbosmooth
-![9.3](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/9.3%20attivo%20turbosmooth.png)
-
-## 10. Creo le sporgenze sulle due facce
-* clicco su edit poly -> polygon e seleziono dalla vista frontale, tenendo premuto crtl, i poligoni centrali
-* con il comando "bevel" creo un restringimento della faccia 
-* con il comando "estrudi" creo il rientro di 2.0
-![10](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/9.4%20faccia%20anteriore.png)
-
-* aggiungo un loop esterno al cerchio appena creato 
-![10.1](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/9.5%20aggiungo%20due%20loop.png)
-
-* clicco su edit poly -> vertex aggiungo e muovo i vertici in modo da formare un cerchio
-![10.2](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/9.6%20do%20la%20forma%20di%20un%20cerchio.png)
-* seleziono i poligoni che si sono creati tra i due loop e li estrudo verso l'esterno, poi attivo il turbosmooth
-* ripeto le operazioni nell'altra faccia 
-![10.3](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/9.7%20seleziono%20i%20poligoni%20in%20mezzo.png)
-![10.4](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/9.8%20turbosmooth.png)
-
-## 11. Creo il liquido all'interno
-seguendo questo tutorial, passo dopo passo https://www.youtube.com/watch?v=P1lKAnFTYcc
-![11](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/9.9%20liquido.png)
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/finale.png)
