@@ -12,6 +12,8 @@
 * tornando su polygon nel pannello di destra, seleziono adesso le quattro facce piccole del box
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_seleziono%20le%204%20facce%20piccole.png)
 * creo un inset da 1.25 e poi applico un'estruzione (by local normals) di 0.2
+* estrudo anche i polygon creati precedentemente sulle facce grandi
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_estrudo%20gli%20inset.png)
 * torno su edge (pannelo di destra) e seleziono tutti gli edge verticali (IMPORTANTE: selezionare gli edge di entrambe le facce, ci si può aiutare con la visione "wireframe") e clicco prima su Ring e poi su connect (pannello a destra)
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_seleziono%20gli%20edge%20orizzontali.png)
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_connect%20verticale.png)
