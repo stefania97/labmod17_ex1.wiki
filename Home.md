@@ -23,7 +23,7 @@
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_seleziono%20i%20vertici.png)
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_scalo%20i%20vertici.png)
 * seleziono i vertici centrali e li scalo lungo l'asse y verso l'esterno
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_scalo%20lungo%20l'asse%20y.png) 
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_scalo%20vertici%20centro.png)
 * attivo il turbosmooth e imposto "iterations" a 3
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_attivo%20turbo.png)
 
