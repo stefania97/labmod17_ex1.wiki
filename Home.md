@@ -51,7 +51,7 @@
 * seleziono i vertici in cima al collo e li scalo completamente secondo l'asse y, in modo da renderli piatti. Poi li scalo in modo da fargli assumere la giusta conformazione
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3_appiattisco%20i%20vertici%20in%20cima.png)
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3_scalo%20i%20vertici%20in%20cima.png)
-* applico il turbosmooth con iterations:2
+* aggiungo un loop a metà del collo e applico il turbosmooth con iterations 1
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3_turbosmooth.png)
 
 
