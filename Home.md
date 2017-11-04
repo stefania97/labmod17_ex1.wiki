@@ -7,7 +7,7 @@
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_inset%20numero%201.png)
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_inset%20numero%202.png)
 * solo su una delle due facce (che sarà il retro della boccetta) applico altri due inset, uno da 1,0 e l'altro da 0.36
-* selezionando "edge" dal pannello a destra, clicco su Swift loop in alto e aggiungo 4 loop in prossimità degli inset appena creati
+* selezionando "edge" dal pannello a destra, clicco su Swift loop in alto e aggiungo 4 loop in prossimità degli inset appena creati, da entrambe le facce
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_aggiungo%204%20loop.png)
 * tornando su polygon nel pannello di destra, seleziono adesso le quattro facce piccole del box
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_seleziono%20le%204%20facce%20piccole.png)
