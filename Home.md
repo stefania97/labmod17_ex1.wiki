@@ -1,20 +1,18 @@
 ## Modellazione del corpo principale
 * creo un "box" con dimensioni 10x10x3
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_creo%20box.png)
-* lo rendo una "editable poly" (tasto destro -> convert to -> editable poly)
+* clicco su Edit poly (edit poly) in modo da poterlo modificare
 * clicco su polygon e seleziono le due facce grandi del box
 * cerco il comando inset (sotto edit polygon, nel pannello a destra) e ne applico prima uno da da 1.6 e poi uno da 0.36 
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_inset%20numero%201.png)
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_inset%20numero%202.png)
 * solo su una delle due facce (che sarà il retro della boccetta) applico altri due inset, uno da 1,0 e l'altro da 0.36
-* selezionando "edge" dal pannello a destra, clicco su Swift loop in alto e aggiungo 4 loop in prossimità degli inset appena creati, da entrambe le facce
+* selezionando "edge" dal pannello a destra, aggiungo un loop in  prossimità di ciascun inset appena creato
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_aggiungo%204%20loop.png)
 * tornando su polygon nel pannello di destra, seleziono adesso le quattro facce piccole del box
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_seleziono%20le%204%20facce%20piccole.png)
 * creo un inset da 1.25 e poi applico un'estruzione (by local normals) di 0.2
-* estrudo anche i polygon creati precedentemente sulle facce grandi
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_estrudo%20gli%20inset.png)
-* torno su edge (pannelo di destra) e seleziono tutti gli edge verticali (IMPORTANTE: selezionare gli edge di entrambe le facce, ci si può aiutare con la visione "wireframe") e clicco prima su Ring e poi su connect (pannello a destra)
+* torno su edge (pannelo di destra) e seleziono tutti gli edge verticali (IMPORTANTE: selezionare gli edge di entrambe le facce, ci si può aiutare con la visione "wireframe") e clicco su connect (pannello a destra)
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_seleziono%20gli%20edge%20orizzontali.png)
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_connect%20verticale.png)
 * ripeto il procedimento con gli edge orizzontali
@@ -22,38 +20,44 @@
 * seleziono contemporaneamente (tenendo premuto ctrl) i vertici (da entrambe le facce) delle diagonali e li scalo fino ad ottenere un ottagono
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_seleziono%20i%20vertici.png)
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_scalo%20i%20vertici.png)
-* seleziono i vertici centrali e li scalo lungo l'asse y verso l'esterno
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_scalo%20vertici%20centro.png)
-* attivo il turbosmooth e imposto "iterations" a 3
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_attivo%20turbo.png)
 
 
 ## Modellazione della base
-* applico il modificatore "slice" alla base del corpo principale (lo si trova nel menù a tendina dei modificatori sulla destra)
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2_slice.png)
-* creo una nuova edit poly, clicco su border e seleziono il bordo vuoto appena tagliato
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2_border.png)
-* aggiungo un "cap", ovvero una copertura piatta (il comando lo si trova nel pannello di destra sotto "edi borders")
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2_cap.png)
-* clicco su polygon e poi su "cut" (nel pannello di destra sotto "edit geometry") creando due tagli per escludere la parte che non serve per la base
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2_cut.png)
-* seleziono solo la polygon centrale e applico un inset da 0.45 e poi estrudo di 0.34
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2_inset%20e%20extrude.png)
+* seleziono gli edges evidenziati in figura e clicco su connect
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2%20seleziono%20edges%20per%20connect.png)
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2.1%20conncect.png)
+* seleziono i polygon al di sotto della linea appena tracciata e li elimino
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2.2%20seleziono%20polygons.png)
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2.3%20elimino%20polyogns.png)
+* appiattisco i vertici allineandoli all'esse x
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2.4%20appiattisco%20vertex.png)
+* clicco su border e poi su cap (pannello di destra)
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2.5%20seleziono%20border.png)
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2.6%20cap.png)
+* essendomi resa conto di aver dato troppo spessore alla boccetta la assottiglio spostando leggermente i vertici più esterni verso l'interno
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2.7%20assottiglio.png)
+LA BASE E' DA COMPLETARE
 
-
-## Modellazione del collo della boccetta
-* creo una nuove edit poly, clicco su edge, seleziono gli edge in corrispondenza del collo della boccetta e cancello (canc da tastiera)
-* clicco su border e tenendo premuto shift + muovi verso l'alto creo il collo della boccetta
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3_seleziono%20gli%20edge.png)
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3_cancello.png)
-* clicco su vertex e seleziono i vertici in prossimità del collo e li scalo in modo da diminuire il loro spessore man mano che ci si avvicina al collo
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3_seleziono%20vertici%20prossimi%20al%20collo.png)
-* seleziono i vertici in cima al collo e li scalo completamente secondo l'asse y, in modo da renderli piatti. Poi li scalo in modo da fargli assumere la giusta conformazione
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3_appiattisco%20i%20vertici%20in%20cima.png)
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3_scalo%20i%20vertici%20in%20cima.png)
-* aggiungo un loop a metà del collo e applico il turbosmooth con iterations 1
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3_turbosmooth.png)
-
+## Modellazione del collo della boccetta: uso un metodo alternativo alle booleane
+* seleziono i due edges evidenziati in figura e clicco su Conncet (pannello di destra). Si formerà un rettangolo:
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3%20conncet.png)
+* seleziono i vertici di una delle due diagonali e clicco su Conncet poi ripeto il procedimento con i vertici dell'altra diagonale
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3.1%20conncet%20vetex.png)
+* seleziono il vertice centrale e clicco su Chamfer in modo da creare una sorta di cerchio
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3.2%20chamfer.png)
+* adesso su edges seleziono a turno uno degli edge che compongono il cerchio e uno più esterno (come in figura) e clicco su connect
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3.3%20conncet%20edges.png)
+* seleziono adesso vertici al centro e applico il modificatore Spherify
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3.4%20seleziono%20vertici%20al%20centro.png)
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3.5%20spherify.png)
+* scalo il cerchio ottenuto (tramite border) rendendolo un po' più grande
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3.6%20scalo%20il%20cerchio.png)
+* allungo il collo (tramite edges) con muovi+shift
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3.7%20allungo%20il%20collo.png)
+* allineo i vertici all'asse y
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3.8%20allineo%20vertici.png)
+* do spessore al collo con scala+shift
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3.9%20do%20spessore.png)
 
 ## Modellazione del tappo
 * creo il profilo del tappo usando i punti minimi necessari (strumento linea nel pannello a destra) per una forma ancora approssimativa
