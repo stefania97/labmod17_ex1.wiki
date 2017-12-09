@@ -36,7 +36,7 @@
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2.6%20cap.png)
 * essendomi resa conto di aver dato troppo spessore alla boccetta la assottiglio spostando leggermente i vertici più esterni verso l'interno
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2.7%20assottiglio.png)
-LA BASE E' DA COMPLETARE
+
 
 ## Modellazione del collo della boccetta: uso un metodo alternativo alle booleane
 * seleziono i due edges evidenziati in figura e clicco su Conncet (pannello di destra). Si formerà un rettangolo:
@@ -61,9 +61,12 @@ LA BASE E' DA COMPLETARE
 
 ## Modellazione del tappo
 * creo il profilo del tappo usando i punti minimi necessari (strumento linea nel pannello a destra) per una forma ancora approssimativa
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/5_linea.png)
 * seleziono i vertici che voglio modellare-> tasto destro -> Bezier corner -> strumento muovi e faccio assumere loro la forma più corretta (https://www.youtube.com/watch?v=Qjnz8JEfOlU)
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4_linea%20e%20tappo.png)
-* quando sono soddisfatta della sagoma esco da vertex e clicco su line, poi applicho il modificatore "lathe" che fa ruotare la linea di 360° e aumento i segmenti in modo da rendere il tappo più curvo
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4_tappo%20finito.png)
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/5_vertici%20bezier.png)
+* quando sono soddisfatta della sagoma applicho il modificatore "lathe" che fa ruotare la linea di 360°. Espandendo le opzioni si trova axes che permette di muovere l'asse e quindi dare la giusta forma
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/5_lathe.png)
 * unisco il tappo alla boccetta e clicco su "attach" per renderlo un unico oggetto
-
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/5_attach.png)
+* applico il turbosmooth con iterazioni 3
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/5_turbo.png)
