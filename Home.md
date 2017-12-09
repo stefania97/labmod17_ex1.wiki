@@ -63,5 +63,3 @@
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4_tappo%20finito.png)
 * unisco il tappo alla boccetta e clicco su "attach" per renderlo un unico oggetto
 
-ed ecco il risultato
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/finale.png)
