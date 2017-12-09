@@ -59,6 +59,20 @@
 * do spessore al collo con scala+shift
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3.9%20do%20spessore.png)
 
+
+## Modellazione della base_parte 2
+* seleziono gli edges laterali della base e clicco su connect
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4_seleziono%20edges.png)
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4_1%20connect.png)
+* ripeto l'operazione con gli edges orizzontali
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4_2%20seleziono2.png)
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4_3%20connect2.png)
+* seleziono la faccia appena creata e applico bevel
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4_4%20polygon.png)
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4_5%20bevel.png)
+
+
+
 ## Modellazione del tappo
 * creo il profilo del tappo usando i punti minimi necessari (strumento linea nel pannello a destra) per una forma ancora approssimativa
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/5_linea.png)
