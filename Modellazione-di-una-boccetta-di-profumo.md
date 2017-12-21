@@ -29,38 +29,11 @@
 * seleziono i polygon al di sotto della linea appena tracciata e li elimino
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2.2%20seleziono%20polygons.png)
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2.3%20elimino%20polyogns.png)
-* appiattisco i vertici allineandoli all'esse x
+* appiattisco i vertici e li allineo
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2.4%20appiattisco%20vertex.png)
 * clicco su border e poi su cap (pannello di destra)
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2.5%20seleziono%20border.png)
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2.6%20cap.png)
-* essendomi resa conto di aver dato troppo spessore alla boccetta la assottiglio spostando leggermente i vertici più esterni verso l'interno
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2.7%20assottiglio.png)
-
-
-## Modellazione del collo della boccetta: uso un metodo alternativo alle booleane
-* seleziono i due edges evidenziati in figura e clicco su Conncet (pannello di destra). Si formerà un rettangolo:
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3%20conncet.png)
-* seleziono i vertici di una delle due diagonali e clicco su Conncet poi ripeto il procedimento con i vertici dell'altra diagonale
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3.1%20conncet%20vetex.png)
-* seleziono il vertice centrale e clicco su Chamfer in modo da creare una sorta di cerchio
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3.2%20chamfer.png)
-* adesso su edges seleziono a turno uno degli edge che compongono il cerchio e uno più esterno (come in figura) e clicco su connect
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3.3%20conncet%20edges.png)
-* seleziono adesso vertici al centro e applico il modificatore Spherify
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3.4%20seleziono%20vertici%20al%20centro.png)
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3.5%20spherify.png)
-* scalo il cerchio ottenuto (tramite border) rendendolo un po' più grande
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3.6%20scalo%20il%20cerchio.png)
-* allungo il collo (tramite edges) con muovi+shift
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3.7%20allungo%20il%20collo.png)
-* allineo i vertici all'asse y
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3.8%20allineo%20vertici.png)
-* do spessore al collo con scala+shift
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/3.9%20do%20spessore.png)
-
-
-## Modellazione della base_parte 2
 * seleziono gli edges laterali della base e clicco su connect
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4_seleziono%20edges.png)
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4_1%20connect.png)
@@ -74,13 +47,14 @@
 
 
 ## Modellazione del tappo
-* creo il profilo del tappo usando i punti minimi necessari (strumento linea nel pannello a destra) per una forma ancora approssimativa
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/5_linea.png)
-* seleziono i vertici che voglio modellare-> tasto destro -> Bezier corner -> strumento muovi e faccio assumere loro la forma più corretta (https://www.youtube.com/watch?v=Qjnz8JEfOlU)
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/5_vertici%20bezier.png)
-* quando sono soddisfatta della sagoma applicho il modificatore "lathe" che fa ruotare la linea di 360°. Espandendo le opzioni si trova axes che permette di muovere l'asse e quindi dare la giusta forma
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/5_lathe.png)
+*creo una sfera con 8 segmenti ed elimino i polygon inferiori
+*seleziono il border e lo estrudo con muovi+shift
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/5_creo%20tappo.png)
+* scalo gli edges in modo da fargli assumere la giusta forma
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/5_scalo.png)
+* applico il turbo momentaneamente per vedere l'effetto finale
+![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/6_turbo.png)
+
 * unisco il tappo alla boccetta e clicco su "attach" per renderlo un unico oggetto
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/5_attach.png)
-* applico il turbosmooth con iterazioni 3
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/5_turbo.png)
+* applico il turbosmooth a tutto con iterazioni 3
+
