@@ -22,30 +22,6 @@
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/1_scalo%20i%20vertici.png)
 
 
-## Modellazione della base
-* seleziono gli edges evidenziati in figura e clicco su connect
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2%20seleziono%20edges%20per%20connect.png)
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2.1%20conncect.png)
-* seleziono i polygon al di sotto della linea appena tracciata e li elimino
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2.2%20seleziono%20polygons.png)
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2.3%20elimino%20polyogns.png)
-* appiattisco i vertici e li allineo
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2.4%20appiattisco%20vertex.png)
-* clicco su border e poi su cap (pannello di destra)
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2.5%20seleziono%20border.png)
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/2.6%20cap.png)
-* seleziono gli edges laterali della base e clicco su connect
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4_seleziono%20edges.png)
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4_1%20connect.png)
-* ripeto l'operazione con gli edges orizzontali
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4_2%20seleziono2.png)
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4_3%20connect2.png)
-* seleziono la faccia appena creata e applico bevel
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4_4%20polygon.png)
-![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/4_5%20bevel.png)
-
-
-
 ## Modellazione del tappo
 *creo una sfera con 8 segmenti ed elimino i polygon inferiori
 *seleziono il border e lo estrudo con muovi+shift
