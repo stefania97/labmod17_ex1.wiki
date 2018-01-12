@@ -24,6 +24,7 @@
 
 ## Modellazione del tappo
 *creo una sfera con 8 segmenti ed elimino i polygon inferiori
+
 *seleziono il border e lo estrudo con muovi+shift
 ![](https://github.com/stefania97/labmod17_ex1/blob/master/img/tutorial/5_creo%20tappo.png)
 * scalo gli edges in modo da fargli assumere la giusta forma
